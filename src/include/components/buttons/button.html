@@ -1,0 +1,13 @@
+// button type 정의 // variant: primary, secondary, tertiary // // size: sm, md,
+lg ======= {% macro button(label, class="", isActive=false, variant="primary",
+size="md") %}
+
+<button
+  type="button"
+  class="button {{class}} {{ 'active' if isActive }} "
+  data-variant="{{ variant }}"
+  data-size="{{ size }}"
+>
+  <span>{{ label }}</span>
+</button>
+{% endmacro %}

@@ -1,0 +1,69 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/pub-list.css" />
+    <title>Eleventy Setting</title>
+  </head>
+  <div class="pub-wrap">
+    <header class="pub-header">
+      <h1 class="pub-title">작업 페이지 목록</h1>
+      <div class="header-right">
+        <span>전체 : {{ collections.allPages | length }}</span>
+        <span>완료 : {{ collections.allPages | countStatus("완료") }}</span>
+        <span>진행중 : {{ collections.allPages | countStatus("진행중") }}</span>
+        <span>대기 : {{ collections.allPages | countStatus("대기") }}</span>
+      </div>
+    </header>
+    <ul class="pub-list">
+      {% for post in collections.allPages %}
+      <li class="pub-item {{ 'complete' if post.data.status == '완료' }}">
+        <div class="key pub-item-row">
+          <span class="item-title">key</span>
+          <span class="item-con">{{ post.data.key }}</span>
+        </div>
+        <div class="status pub-item-row">
+          <span class="item-title">상태</span
+          ><span class="item-con">{{ post.data.status }}</span>
+        </div>
+        <div class="url pub-item-row">
+          <span class="item-title">경로</span>
+          <span class="item-con"
+            ><a href="{{ post.url }}"> {{ post.url }} </a></span
+          >
+        </div>
+        <div class="title pub-item-row">
+          <span class="item-title">화면명</span>
+          <span class="item-con"
+            >{{ post.data.title if post.data.title else post.fileSlug }}</span
+          >
+        </div>
+        <div class="breadcrumb pub-item-row">
+          <span class="item-title">경로</span>
+          <span class="item-con"
+            >{{ post.data.breadcrumb if post.data.breadcrumb else "" }}</span
+          >
+        </div>
+        <div class="author pub-item-row">
+          <span class="item-title">작업자</span>
+          <span class="item-con"
+            >{{ post.data.author if post.data.author else "없음" }}</span
+          >
+        </div>
+        <div class="date pub-item-row">
+          <span class="item-title">최종 수정일</span>
+          <span class="item-con">{{ post.date | dateFilter }}</span>
+        </div>
+        <div class="empty pub-item-row">
+          <span class="item-title">비고</span>
+          <span class="item-con">
+            {% for item in post.data.empty %}
+            <div>{{ item }}</div>
+            {% endfor %}
+          </span>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</html>

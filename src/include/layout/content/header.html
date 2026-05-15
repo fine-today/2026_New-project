@@ -1,0 +1,11 @@
+{% import "layout/content/breadcrumb.html" as b %} {% macro header(title) %}
+<header>
+  <h1>로고</h1>
+  <nav>
+    <ul>
+      {# 상위에서 받은 title을 다시 하위 매크로로 전달 #} {{ b.breadcrumb(title)
+      }}
+    </ul>
+  </nav>
+</header>
+{% endmacro %}

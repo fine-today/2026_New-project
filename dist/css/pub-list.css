@@ -1,0 +1,490 @@
+@charset "UTF-8";
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+main,
+menu,
+nav,
+section {
+  display: block;
+}
+
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+}
+
+article,
+aside,
+audio,
+blockquote,
+body,
+canvas,
+caption,
+dd,
+details,
+div,
+dl,
+dt,
+embed,
+fieldset,
+figcaption,
+figure,
+footer,
+form,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+header,
+html,
+iframe,
+legend,
+li,
+main,
+menu,
+nav,
+ol,
+p,
+pre,
+section,
+summary,
+table,
+tbody,
+td,
+template,
+textarea,
+tfoot,
+th,
+thead,
+tr,
+ul,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: inherit;
+  font-family: inherit;
+  box-sizing: border-box;
+  word-break: break-all;
+}
+
+a,
+em,
+span {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+b,
+strong {
+  font-weight: 600;
+}
+
+address,
+cite,
+dfn,
+em,
+i {
+  font-style: normal;
+}
+
+img {
+  border: none;
+  vertical-align: middle;
+}
+
+audio,
+img,
+video {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+svg {
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+switch {
+  display: none;
+}
+
+figcaption,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+mark {
+  background-color: #ff0;
+  color: #000;
+}
+
+small {
+  font-size: 90%;
+}
+
+sub,
+sup {
+  position: relative;
+  font-size: 0.9em;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+del {
+  color: #aaa !important;
+  text-decoration: line-through;
+}
+
+label {
+  display: inline-block;
+  cursor: pointer;
+}
+
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+template {
+  display: none;
+}
+
+summary {
+  display: list-item;
+  cursor: pointer;
+}
+
+output {
+  display: inline-block;
+}
+
+ul,
+ul > li {
+  list-style: none;
+}
+
+ol {
+  overflow: hidden;
+  position: relative;
+  counter-reset: number;
+}
+
+ol > li {
+  counter-increment: number;
+}
+
+ol > li:before {
+  content: counter(number, decimal) ".";
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+caption {
+  overflow: hidden;
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  background: 0 0;
+  font-size: 0;
+  color: transparent;
+  line-height: 0;
+  text-indent: 100%;
+}
+
+legend {
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  background: 0 0;
+  font-size: 0;
+  color: transparent;
+  line-height: 0;
+}
+
+fieldset {
+  border: none;
+  min-width: 0;
+}
+
+hr {
+  overflow: hidden;
+  position: absolute;
+  height: 0;
+  width: 0;
+}
+
+:after,
+:before {
+  display: none;
+  content: "";
+}
+
+.clearfix {
+  display: block;
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.clear {
+  clear: both;
+}
+
+.hide {
+  display: none;
+}
+
+/* .skip{overflow:hidden;position:absolute;width:1px;height:1px;background:0 0;font-size:0!important;color:transparent!important;line-height:0} */
+.skip {
+  overflow: hidden;
+  display: inline-block;
+  border: 0;
+  position: absolute;
+  z-index: -1;
+  width: 1px;
+  height: 1px;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+} /* 250312 접근성이슈 수정 */
+button,
+input,
+optgroup,
+select,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: 1px solid;
+  box-sizing: border-box;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+  line-height: inherit;
+  vertical-align: middle;
+}
+
+button,
+input,
+select {
+  display: inline-block;
+}
+
+button,
+input {
+  overflow: visible;
+}
+
+input[type=search],
+input[type=text] {
+  border-radius: 0;
+  appearance: none;
+}
+
+input[type=search] {
+  outline-offset: -2px;
+  appearance: none;
+}
+
+input[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+input[type=file] {
+  border: none;
+}
+
+input[type=file]::-webkit-file-upload-button {
+  font: inherit;
+  appearance: button;
+  appearance: button;
+  border: 1px solid #bbb;
+  background: #e0e0e0;
+  box-shadow: none;
+}
+
+input[type=checkbox],
+input[type=radio] {
+  padding: 0;
+  border: none;
+}
+
+button,
+select {
+  text-transform: none;
+}
+
+[type=button],
+[type=reset],
+[type=submit],
+button {
+  overflow: visible;
+  border-color: transparent;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+textarea {
+  display: block;
+  overflow: auto;
+  resize: vertical;
+}
+
+input[disabled] {
+  background-color: #ebebeb;
+}
+
+select:disabled {
+  background-color: #ebebeb;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media screen and (max-width: 768px) {
+  .skip,
+  caption,
+  legend {
+    overflow: visible;
+    font-size: 3px !important;
+  }
+}
+/* 250312 접근성이슈 추가 */
+.screenOut {
+  overflow: hidden;
+  display: inline-block;
+  border: 0;
+  position: absolute;
+  z-index: -1;
+  width: 1px;
+  height: 1px;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+}
+
+:focus-visible,
+input:focus-visible + label {
+  outline-offset: -1px;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.pub-wrap {
+  display: block;
+  width: 1200px;
+  margin: 64px auto 0;
+  padding: 20px 0 60px;
+  min-height: calc(100% - 64px);
+}
+@media all and (max-width: 1200px) {
+  .pub-wrap {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+.pub-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 64px;
+  background-color: #f6f6f6;
+  padding: 0 100px;
+}
+.pub-header .pub-title {
+  font-size: 24px;
+}
+.pub-header .header-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.pub-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 20px;
+  position: relative;
+}
+
+.pub-item {
+  display: block;
+  border-radius: 10px;
+  padding: 20px;
+  position: relative;
+  z-index: 10;
+}
+.pub-item::before {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+.pub-item.complete::before {
+  background-color: #f7fcf5;
+}
+.pub-item .pub-item-row {
+  display: flex;
+  margin: 10px 0;
+}
+.pub-item .pub-item-row .item-title {
+  font-weight: bold;
+  position: relative;
+}
+.pub-item .pub-item-row .item-title::after {
+  display: inline-block;
+  content: " : ";
+  position: relative;
+  padding: 0 8px 0 5px;
+}
+.pub-item .pub-item-row .item-con {
+  flex: 1;
+  word-break: break-all;
+}
+
+/*# sourceMappingURL=pub-list.css.map */

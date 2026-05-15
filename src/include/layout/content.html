@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>{{ title }} | 내 사이트</title>
+  </head>
+  <body>
+    {% include "layout/content/header.html" %}
+
+    <main>
+      {# {{ content | safe }} 부분이 각 페이지의 내용이 들어갈 자리가 됩니다 #}
+      {{ content | safe }}
+    </main>
+
+    {% include "layout/content/footer.html" %}
+    <script src="/js/script.js"></script>
+  </body>
+</html>
